@@ -41,7 +41,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // Scroll reveal animation
-const reveals = document.querySelectorAll('.section-header, .product-card, .supply-card, .feature, .step, .about-card, .quote-info, .quote-form');
+const reveals = document.querySelectorAll('.section-header, .product-card, .supply-card, .feature, .step, .about-card, .quote-info, .quote-form, .product-lineup, .supply-img-card, .about-hero-img, .banner-tagline');
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
